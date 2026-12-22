@@ -2,8 +2,6 @@
 
 An interactive Excel dashboard analysing sales for Desi Drapes, a fictional online clothing store, with suggestions for 2026.
 
-> Practice project on a sample dataset. The store name is fictional and the order dates were shifted from 2022 to 2025.
-
 ![Dashboard](dashboard.png)
 
 ## Objective
